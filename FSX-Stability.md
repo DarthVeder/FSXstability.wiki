@@ -1,7 +1,1 @@
-### Description
-
-### Installation
-
-### Usage
-
-### License
+**User Manual**
